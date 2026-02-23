@@ -1,0 +1,12 @@
+apiVersion: tekton.dev/v1alpha1
+kind: Task
+metadata:
+  name: hello-task3
+spec:
+  steps:
+    - name: echo
+      image: ubuntu
+      command:
+        - sleep
+      args:
+        - "10"
